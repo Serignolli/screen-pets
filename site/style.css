@@ -126,6 +126,7 @@ nav .container { display: flex; align-items: center; justify-content: space-betw
 .kinds { padding: 64px 0; }
 .kinds-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 18px; }
 .kind { position: relative; background: var(--card); border: 3px solid var(--ink); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; }
+.kind h2 { font-size: 1.3rem; }
 .kind p { color: var(--ink2); margin: 0 0 10px; }
 .kind .where { display: inline-block; font-weight: 800; font-size: .85rem; color: var(--accent2); background: var(--bg2); border-radius: 999px; padding: 2px 10px; }
 .kind-ico { display: block; height: 44px; margin-bottom: 8px; }
